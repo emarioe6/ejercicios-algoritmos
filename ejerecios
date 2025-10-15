@@ -1,0 +1,150 @@
+1 Diseñar un algoritmo que, dados dos números, muestre por pantalla su suma.
+
+Algoritmo suma
+    Entero n1, n2, suma
+    Leer n1
+    Leer n2
+    suma <- n1 + n2
+    imprimir "La suma es: ", suma
+FinAlgoritmo
+
+
+2 Realice un algoritmo que solicite dos datos: país y capital. Y luego muestre la
+capital del país. El cartel debe ser como lo indica el siguiente ejemplo:
+“Katmandú es la capital de Nepal”
+
+    cadena caoital_del_pais
+    imprimir "Ingrese el nombre del país:"
+    Leer pais
+    imprimir "Ingrese el nombre de la capital:"
+    Leer capital
+
+    Escribir capital, " es la capital de ", pais
+Finalgoritmo
+
+
+
+ 3 Crear un algoritmo que muestre por pantalla el doble y el triple de un número
+ingresado por teclado
+
+real numero_doble,numero_triple
+ imprimir "Ingrese un número:"
+    Leer numero
+
+    doble <- numero_doble * 2
+    triple <- numero_triple * 3
+
+    imprimir "El doble es: ", doble
+    imprimir "El triple es: ", triple
+FinAlgoritmo
+
+4 Diseñar un algoritmo que imprima el cuadrado y el cubo de un número ingresado
+por teclado.
+  
+Real numero_cuadrado, numero_cubo
+
+    imprimir "Ingrese un número:"
+    Leer numero
+
+    cuadrado <- numero_cuadrado ^ 2
+    cubo <- numero_cubo ^ 3
+
+    imprimir "El cuadrado es: ", cuadrado
+    imprimir "El cubo es: ", cubo
+FinProceso
+
+ Diseñar un algoritmo que pida un número por teclado y luego imprima el número
+siguiente al ingresado.
+
+    Real numero, numero_siguiente
+
+    imprimir "Ingrese un número:"
+    Leer numero
+
+    numero_siguiente <- numero + 1
+
+    imprimir "El número siguiente es: ", numero_siguiente
+FinProceso
+
+6 Diseñar un algoritmo que genere un número aleatorio del 0 al 200, lo muestre y
+luego calcule y muestre el mismo número aumentado en un 30 %
+
+Real numero, numero_aumentado
+
+    numero <- Aleatorio(0, 200)
+
+    imprimir "El número generado es: ", numero
+
+    numero_aumentado <- numero + (numero * 0.30)
+
+    imprimir "El número aumentado en un 30% es: ", numero_aumentado
+FinProceso
+
+7 Diseñar un algoritmo que genere un número aleatorio del 10 al 50, lo muestre y
+luego calcule y muestre el mismo número disminuido en un 15 %. 8.
+
+
+    numero <- Aleatorio(10, 50)
+
+    imprimir "El número generado es: ", numero
+
+    numero_disminuido <- numero - (numero * 0.15)
+
+    imprimir  "El número disminuido en un 15% es: ", numero_disminuido
+FinProceso
+
+8 Diseñe un algoritmo para ingresar dos palabras (A, B) y luego realice el
+intercambio de sus valores. Finalmente mostrar el contenido de A y de B
+
+Cadena A, B, Auxiliar
+
+    imprimir "Ingrese la primera palabra (A):"
+    Leer A
+
+    imprimir "Ingrese la segunda palabra (B):"
+    Leer B
+
+    Auxiliar <- A
+    A <- B
+    B <- Auxiliar
+
+    imprimir "Después del intercambio:"
+    imprimir "A = ", A
+    imprimir "B = ", B
+FinProceso
+
+9 Crear un algoritmo que convierta y muestre un valor ingresado en centímetros a
+yardas, metros, pies y pulgadas.
+
+real centimetros, yardas, metros, pies, pulgadas
+
+    imprimir "Ingrese el valor en centímetros:"
+    Leer centimetros
+
+    metros <- centimetros / 100
+    pulgadas <- centimetros / 2.54
+    pies <- centimetros / 30.48
+    yardas <- centimetros / 91.44
+
+    Escribir "Equivale a:"
+    Escribir metros, " metros"
+    Escribir pulgadas, " pulgadas"
+    Escribir pies, " pies"
+    Escribir yardas, " yardas"
+FinProceso
+
+10 Diseñar un algoritmo que, dados dos números, muestre la operación módulo de esos
+números.
+
+Entero numero1, numero2, resultado
+
+    Escribir "Ingrese el primer número:"
+    Leer numero1
+
+    Escribir "Ingrese el segundo número:"
+    Leer numero2
+
+    resultado <- numero1 MOD numero2
+
+    Escribir "El resultado del módulo es: ", resultado
+FinProceso
